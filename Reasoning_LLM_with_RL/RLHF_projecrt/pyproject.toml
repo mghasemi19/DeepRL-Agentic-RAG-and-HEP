@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codex-rlhf"
+version = "0.1.0"
+description = "Train a human preference reward model and apply PPO to a small Qwen policy."
+requires-python = ">=3.11"
+dependencies = ["torch>=2.8,<2.16", "transformers>=4.57,<5.13", "safetensors>=0.5,<1"]
+
+[project.scripts]
+rlhf = "rlhf.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,11 @@
+{
+  "reward_pairs": 24,
+  "validation_pairs": 12,
+  "reward_epochs": 1,
+  "ppo_updates": 2,
+  "rollouts": 2,
+  "max_prompt_tokens": 256,
+  "max_pair_tokens": 384,
+  "response_tokens": 32,
+  "eval_examples": 4
+}
